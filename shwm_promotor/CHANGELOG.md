@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.23 — Manual campaign completion
+
+- Record owner-reported outcomes for all groups of an unscheduled assisted campaign in one confirmation.
+- Preserve history and the completion report across restarts; prevent duplicate promotion and keep uncertain outcomes UNKNOWN.
+- Include reported results in daily limits, group intervals and authorized repeat checks. Do not invent publication times.
+- Keep manual submission and existing browser closure safeguards. Unified Updates supplies the matching Core integration; restart HA Core when prompted.
+
 ## 2.0.0-alpha.22 — Prepare before approval
 
 - Prepare up to four selected Chromium cards with descriptions, links and photos before one owner approval.
