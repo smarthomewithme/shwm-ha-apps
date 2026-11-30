@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.21 — One-approval campaign
+
+- Approve the reviewed materials and times for up to four groups in one step.
+- Prepare the next due editor and pause preparation when needed. The owner submits each post in Facebook.
+- Review overdue slot shifts before applying them and retain the final report by group.
+- Unified Updates supplies the matching Core integration. Restart HA Core when prompted.
+
 ## 2.0.0-alpha.20 — Reliable Multi-Tab preparation
 
 - Prepare up to four tabs with independent progress and retry individual failed cards.
