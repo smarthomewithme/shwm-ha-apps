@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.24 — Publisher Engine Readiness
+
+- Prepare a transport-neutral publisher engine, with sequential approved campaigns, durable attempts and evidence-only reconciliation in isolated tests.
+- Stop on uncertain results or expired execution windows; allow disarming and manual fallback. Production automatic transport remains blocked.
+- Support stable SemVer in Unified Updates while retaining downgrade and checksum checks.
+- Verify stopped-volume SQLite and Chromium profile backup and restore in isolated tests. Back up the add-on before updating; restart HA Core when prompted.
+
 ## 2.0.0-alpha.23 — Manual campaign completion
 
 - Record owner-reported outcomes for all groups of an unscheduled assisted campaign in one confirmation.
