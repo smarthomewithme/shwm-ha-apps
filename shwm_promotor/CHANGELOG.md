@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.22 — Prepare before approval
+
+- Prepare up to four selected Chromium cards with descriptions, links and photos before one owner approval.
+- Protect manual editor changes; retry an individual card after manually discarding its previous contents.
+- Reuse verified cards after one approval creates the schedule. The owner submits each post manually.
+- Unified Updates supplies the matching Core integration. Restart HA Core when prompted.
+
 ## 2.0.0-alpha.21 — One-approval campaign
 
 - Approve the reviewed materials and times for up to four groups in one step.
