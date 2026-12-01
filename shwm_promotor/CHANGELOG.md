@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.25 — Manual Offer Intake
+
+- Add separate intake settings and five dynamic MCP tools through the existing Promotor bridge.
+- Report rejected writes as MCP errors and preserve safe SKU diagnostics. Deal approval and revocation remain in the Deal Hunter admin panel.
+- Verify Linux/Chromium/noVNC, SQLite and profile restore. Back up alpha.24 before installation and restart HA Core when prompted.
+- Manual intake is opt-in. The publisher remains paused.
+
 ## 2.0.0-alpha.24 — Publisher Engine Readiness
 
 - Prepare a transport-neutral publisher engine, with sequential approved campaigns, durable attempts and evidence-only reconciliation in isolated tests.
