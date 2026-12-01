@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0-alpha.27 — Unified Updates timer fix
+
+- Mark the integration synchronization timer as an event-loop callback to prevent background-task creation from an executor thread.
+- Regression: 52/52 Node tests and Core update acceptance fixture PASS. Live Core timer acceptance remains pending.
+- Preserve existing offer permissions, manual transport and paused publisher. Back up alpha.26 before updating; restart HA Core only when the matching Core update is ready.
+
 ## 2.0.0-alpha.26 — ChatGPT-first scoped deal reads
 
 - Add optional scope=all to list/get approved offers through existing MCP, with manual Amazon ASIN support and exact affiliate links.
