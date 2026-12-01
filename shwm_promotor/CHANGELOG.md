@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.26 — ChatGPT-first scoped deal reads
+
+- Add optional scope=all to list/get approved offers through existing MCP, with manual Amazon ASIN support and exact affiliate links.
+- Validate product identities, URLs and presentation permissions; preserve null prices and legacy reads. Expanded offers cannot enter the group publishing path.
+- No approve/revoke changes; owner approval remains in Deal Hunter. Publisher stays paused.
+- Full Linux regression: 52/52. Matching Core integration is supplied by Unified Updates; restart HA Core when prompted. Back up alpha.25 before installation.
+
 ## 2.0.0-alpha.25 — Manual Offer Intake
 
 - Add separate intake settings and five dynamic MCP tools through the existing Promotor bridge.
