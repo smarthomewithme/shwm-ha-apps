@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.28 — Native Approval (disabled until separately configured)
+
+- Dedicated owner-bound HA MCP tools for manual offer approve/revoke, isolated from the dynamic dispatcher.
+- Optional delegated credential and pinned endpoint; leave both unset for native card acceptance. No changes to the production Deal Hunter or paused publisher.
+- Linux and private release: 55/55 Node tests, HA fixture, Chromium/noVNC, SQLite/profile restoration and Unified Updates PASS. Actual ChatGPT Allow/Deny still pending.
+- Back up alpha.27 and restart HA Core only after the matching integration update is ready. Do not select Always allow for approval tools.
+
 ## 2.0.0-alpha.27 — Unified Updates timer fix
 
 - Mark the integration synchronization timer as an event-loop callback to prevent background-task creation from an executor thread.
