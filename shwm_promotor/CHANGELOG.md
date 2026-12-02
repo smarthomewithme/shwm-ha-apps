@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0-alpha.29 — Private candidate preparation
+
+- Add candidate_list, candidate_get and candidate_select through the existing dynamic MCP bridge; selection remains private and never approves or publishes.
+- Preserve legacy intake, permissions, paused worker and Native Approval HOLD.
+- Verified private image digest: sha256:5360b66005809e574cccbb78a3b5d072dc1d16d117370c38dc7f53fdff6a9004; matching Core bundle receipt included.
+- Back up alpha.28 before updating. Restart Core only when Unified Updates has installed the matching integration.
+
+
 ## 2.0.0-alpha.28 — Native Approval (disabled until separately configured)
 
 - Dedicated owner-bound HA MCP tools for manual offer approve/revoke, isolated from the dynamic dispatcher.
