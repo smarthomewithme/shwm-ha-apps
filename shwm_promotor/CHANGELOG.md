@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0-alpha.32 — Amazon short links and Cancel
+
+- Accept owner-supplied official Amazon short links (link.amazon or amzn.to) in private Hunter drafts while retaining the exact underlying affiliate URL, ASIN and market, with clear affiliate disclosure. Short-link destination remains unverified until manually checked. Edit labels and short URLs through the UI or owner-bound MCP with revision checks.
+- Cancel an unpublished, unscheduled local preparation batch with “Anuluj niewysłane posty” or the owner-bound MCP. Protect changed and unrelated Chromium tabs; preserve drafts, history, profile, settings, collections and SQLite schema 5. No automatic publication or claim of remote outcome.
+- Verified release: 66/66 Node tests, 0 skipped or failed, including real synthetic Chromium short-link UI and cancellation tests, Chromium/noVNC, SQLite/profile backup and restoration, owner-bound MCP and HA Core update acceptance. [CI run](https://github.com/smarthomewithme/shwm-promotor/actions/runs/52620892442).
+- Verified private image digest: sha256:46fd51f75c6378426bc78203f6643594712281f7a5aff12b5bb08b088599c4a5; matching Core bundle receipt included.
+- Back up alpha.31 before updating. Restart Core only when Unified Updates has installed the matching integration.
+
 ## 2.0.0-alpha.31 — Native manual Hunter editors
 
 - Dedicated owner-bound MCP and “Przygotuj edytory FB” fill up to four native Facebook group editors using exact, current-revision Hunter draft copy and regional affiliate links. The owner checks the draft and clicks native Publish manually.
