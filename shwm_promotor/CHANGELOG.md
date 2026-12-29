@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.0.0-alpha.30 — Hunter affiliate links and group collections
+
+- Prepare private copy-only drafts with 1–12 exact regional affiliate links from Deal Hunter, default language/region selection or explicit groups, and copy-ready text.
+- Create, edit, filter and bulk-select private group collections in the registry and target picker; export/import and dynamic MCP access. Group identity, permissions and existing publication scope remain unchanged.
+- Manual publisher remains paused; no automatic publication or approval bypass.
+- Verified release: 59/59 Node tests, Chromium/noVNC, SQLite/profile restoration, HA Core integration and AwesomeVersion PASS. [CI run](https://github.com/smarthomewithme/shwm-promotor/actions/runs/52607178423).
+- Verified private image digest: sha256:d6dd9cd8f0e8a5780d68e9557fe3a2b5e18da09034c9153d8a6ece23524b6be5; matching Core bundle receipt included.
+- Back up alpha.29 before updating. Restart Core only when Unified Updates has installed the matching integration.
+
 ## 2.0.0-alpha.29 — Private candidate preparation
 
 - Add candidate_list, candidate_get and candidate_select through the existing dynamic MCP bridge; selection remains private and never approves or publishes.
