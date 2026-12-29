@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0-alpha.31 — Native manual Hunter editors
+
+- Dedicated owner-bound MCP and “Przygotuj edytory FB” fill up to four native Facebook group editors using exact, current-revision Hunter draft copy and regional affiliate links. The owner checks the draft and clicks native Publish manually.
+- Respect existing assisted-editor setting, account/group verification, copy-only readiness, and protection of unfinished editors. No scheduling, automatic submission or approval changes. Group collections, draft history, profile and SQLite schema 5 retained.
+- Verified release: 61/61 Node tests, including synthetic Chromium Hunter editor fixture, Chromium/noVNC, SQLite/profile restoration, HA Core integration and AwesomeVersion PASS. [CI run](https://github.com/smarthomewithme/shwm-promotor/actions/runs/52612342629).
+- Verified private image digest: sha256:edf837e50f3f125913afa8f7ad37f3a0af6452811e301c2af1baecccebaefc12; matching Core bundle receipt included.
+- Back up alpha.30 before updating. Restart Core only when Unified Updates has installed the matching integration.
+
 ## 2.0.0-alpha.30 — Hunter affiliate links and group collections
 
 - Prepare private copy-only drafts with 1–12 exact regional affiliate links from Deal Hunter, default language/region selection or explicit groups, and copy-ready text.
