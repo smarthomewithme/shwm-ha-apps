@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-alpha.33 — Remove groups
+
+- Add **Usuń** to the Promotor group registry and the owner-bound `promotor_archive_group` MCP capability. Archiving hides and disables the group, removes it from collections and invalidates affected approvals. History, unrelated groups and Facebook membership remain unchanged; re-import does not restore archived groups.
+- Verified release: 68/68 Node tests, 0 skipped or failed, actual Chromium/X11/noVNC, SQLite and profile restart, owner-bound MCP archive and HA Core update acceptance. [CI run](https://github.com/smarthomewithme/shwm-promotor/actions/runs/52664894678).
+- Private image digest: sha256:9428efbec6d9901bf8dab37f1d5d9cb7cf4270d6784bdaa337fcd1c1e51cd19c; matching Core bundle receipt included.
+- Back up alpha.32 before updating. Restart Core only when Unified Updates has installed the matching integration.
+
 ## 2.0.0-alpha.32 — Amazon short links and Cancel
 
 - Accept owner-supplied official Amazon short links (link.amazon or amzn.to) in private Hunter drafts while retaining the exact underlying affiliate URL, ASIN and market, with clear affiliate disclosure. Short-link destination remains unverified until manually checked. Edit labels and short URLs through the UI or owner-bound MCP with revision checks.
